@@ -1,7 +1,3 @@
-# JPMorgan_Chase_Task_Modules
+# JPMorgan Chase virtual experience tasks
 
-This repository contains all the modules for the tasks, of **JPMC Software Engineering Virtual Experience**
-
-Refer to it if you have any sort of queries !!
-
-Please let me know if there any discrepencies !
+My solutions to the three tasks of the JPMorgan Chase software engineering virtual experience on Forage: a stock price feed in Python and a live chart of it in React with Perspective. The starter code and the task guides are JPMorgan Chase's. This is an online exercise, not employment.
